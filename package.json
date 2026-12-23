@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-se-rattspraxis",
+  "version": "0.1.0",
+  "description": "Sweden court decisions -- Domstolsverket's Rattspraxis (PUH) open API.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-se-rattspraxis": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "se-rattspraxis"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-se-rattspraxis.git"
+  },
+  "mcpName": "io.github.pipeworx-io/se-rattspraxis",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "se-rattspraxis",
+    "gatewaySlug": "se-rattspraxis",
+    "sourceHash": "v1-312eb088af095f9363bfc1d46c3a0d5f57e91c84f044fce68794199c079ff243",
+    "sourceCommit": "9823044036db17b99f6a3111b1a6f1ff3e698e78"
+  }
+}
